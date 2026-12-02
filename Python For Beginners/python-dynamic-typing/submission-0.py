@@ -1,0 +1,10 @@
+variable=5
+print(type(variable))
+variable=5.5
+print(type(variable))
+variable=True
+print(type(variable))
+variable="sas"
+print(type(variable))
+variable=["ew"]
+print(type(variable))
